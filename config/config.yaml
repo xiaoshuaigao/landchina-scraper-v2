@@ -1,0 +1,17 @@
+# Bright Data 代理配置
+bright_data:
+  host: "brd.superproxy.io"
+  port: 33335
+  username: "brd-customer-YOUR_USERNAME-zone_YOUR_ZONE"
+  password: "YOUR_PASSWORD"
+
+# 爬虫配置
+scraper:
+  base_url: "https://www.landchina.com/"
+  headless: true              # 是否无头模式
+  timeout: 30000              # 页面加载超时（毫秒）
+
+# 输出配置
+output:
+  dir: "output"
+  encoding: "utf-8-sig"       # 带BOM的UTF-8
